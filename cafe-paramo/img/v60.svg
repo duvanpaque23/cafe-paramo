@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t"><title id="t">Ilustración: café de filtro V60</title>
+<rect width="800" height="600" fill="#DCEBE6"/><rect y="440" width="800" height="160" fill="#D9CBB6"/>
+<ellipse cx="400" cy="470" rx="170" ry="22" fill="#C4B49C"/>
+<path d="M300 300 L500 300 L480 460 L320 460Z" fill="#FFFFFF" stroke="#1D221F" stroke-width="5"/>
+<path d="M306 340 L494 340 L482 456 L318 456Z" fill="#5A3A26"/>
+<path d="M240 140 L560 140 L450 290 L350 290Z" fill="#F4F5F3" stroke="#1D221F" stroke-width="5" stroke-linejoin="round"/>
+<rect x="230" y="128" width="340" height="16" rx="6" fill="#1D221F"/><rect x="330" y="286" width="140" height="16" rx="5" fill="#1D221F"/>
+<path d="M400 302 v30" stroke="#5A3A26" stroke-width="6" stroke-linecap="round"/>
+<circle cx="640" cy="420" r="8" fill="#5A3A26"/><circle cx="665" cy="430" r="7" fill="#5A3A26"/><circle cx="150" cy="430" r="8" fill="#5A3A26"/>
+</svg>

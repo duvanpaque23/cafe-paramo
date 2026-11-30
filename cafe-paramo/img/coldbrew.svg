@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t"><title id="t">Ilustración: vaso de cold brew con hielo</title>
+<rect width="800" height="600" fill="#DCEBE6"/><rect y="460" width="800" height="140" fill="#D9CBB6"/>
+<path d="M300 140 L500 140 L475 480 Q473 500 452 500 L348 500 Q327 500 325 480Z" fill="#FFFFFF" opacity=".6" stroke="#1D221F" stroke-width="5"/>
+<path d="M306 210 L494 210 L476 478 Q474 494 454 494 L346 494 Q326 494 324 478Z" fill="#3E2A1E"/>
+<rect x="335" y="225" width="60" height="55" rx="8" fill="#FFFFFF" opacity=".55" transform="rotate(12 365 252)"/>
+<rect x="405" y="260" width="55" height="50" rx="8" fill="#FFFFFF" opacity=".5" transform="rotate(-10 432 285)"/>
+<rect x="350" y="320" width="50" height="46" rx="8" fill="#FFFFFF" opacity=".35"/>
+<path d="M430 60 L410 300" stroke="#2F6F5E" stroke-width="14" stroke-linecap="round"/>
+<path d="M560 230 q40 -20 70 10 q-30 40 -70 -10z" fill="#6E9C8D"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t"><title id="t">Ilustración: chocolate santafereño con queso y pandebono</title>
+<rect width="800" height="600" fill="#E2E6E2"/><rect y="430" width="800" height="170" fill="#D9CBB6"/>
+<ellipse cx="360" cy="460" rx="200" ry="34" fill="#FFFFFF" stroke="#1D221F" stroke-width="5"/>
+<path d="M240 260 L480 260 L455 440 Q450 460 430 460 L290 460 Q270 460 265 440Z" fill="#FFFFFF" stroke="#1D221F" stroke-width="5"/>
+<ellipse cx="360" cy="262" rx="120" ry="18" fill="#6B3E26" stroke="#1D221F" stroke-width="5"/>
+<path d="M478 300 q60 0 55 60 q-5 50 -65 50" fill="none" stroke="#1D221F" stroke-width="10"/>
+<rect x="320" y="230" width="70" height="40" rx="6" fill="#FFF6D8" stroke="#1D221F" stroke-width="4" transform="rotate(-8 355 250)"/>
+<g fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"><path d="M320 220 q-12 -25 0 -50 q12 -25 0 -50"/><path d="M400 215 q-12 -25 0 -50 q12 -25 0 -50"/></g>
+<circle cx="610" cy="430" r="58" fill="#E8B866" stroke="#1D221F" stroke-width="5"/><circle cx="595" cy="415" r="10" fill="#D49A3E"/><circle cx="625" cy="440" r="7" fill="#D49A3E"/>
+</svg>

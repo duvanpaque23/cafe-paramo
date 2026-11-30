@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menú · Café Páramo</title>
+  <meta name="description" content="Carta de Café Páramo: espresso, V60, cold brew, chocolate santafereño y panadería. Precios en pesos colombianos.">
+  <meta name="theme-color" content="#2F6F5E">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== Cabecera: igual en todas las páginas ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Café Páramo, ir al inicio">
+        <span class="logo-mark">CP</span> Café Páramo
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú"><span></span></button>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="index.html">Inicio</a>
+        <a href="menu.html" aria-current="page">Menú</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+        <a class="btn btn-primary btn-sm" href="reservas.html">Reservar mesa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="container page-title">
+      <p class="eyebrow">Carta</p>
+      <h1>Menú</h1>
+      <p class="lead">Precios en pesos colombianos, IVA incluido. Pregunta por el café del día en la barra.</p>
+    </section>
+
+    <section class="container section">
+      <div class="menu-grid">
+        <div class="menu-col">
+          <h2>Café</h2>
+          <div class="menu-item">
+            <div class="menu-line"><span class="name">Espresso</span><span class="dots"></span><span class="price">$6.500</span></div>
+            <small>Doble, 18 g</small>
+          </div>
+          <div class="menu-item">
+            <div class="menu-line"><span class="name">Flat white</span><span class="dots"></span><span class="price">$10.500</span></div>
+            <small>Leche entera o de avena</small>
+          </div>
+          <div class="menu-item">
+            <div class="menu-line"><span class="name">Café de filtro V60</span><span class="dots"></span><span class="price">$9.000</span></div>
+            <small>Origen del mes</small>
+          </div>
+          <div class="menu-item">
+            <div class="menu-line"><span class="name">Cold brew</span><span class="dots"></span><span class="price">$11.000</span></div>
+            <small>Extracción de 12 horas</small>
+          </div>
+        </div>
+        <div class="menu-col">
+          <h2>Otras bebidas</h2>
+          <div class="menu-item">
+            <div class="menu-line"><span class="name">Chocolate santafereño</span><span class="dots"></span><span class="price">$9.500</span></div>
+            <small>Con queso campesino</small>
+          </div>
+          <div class="menu-item">
+            <div class="menu-line"><span class="name">Aromática de la casa</span><span class="dots"></span><span class="price">$6.000</span></div>
+            <small>Hierbas de la sabana</small>
+          </div>
+          <div class="menu-item">
+            <div class="menu-line"><span class="name">Limonada de panela</span><span class="dots"></span><span class="price">$8.500</span></div>
+            <small>Con hierbabuena</small>
+          </div>
+        </div>
+        <div class="menu-col">
+          <h2>Panadería</h2>
+          <div class="menu-item">
+            <div class="menu-line"><span class="name">Almojábana</span><span class="dots"></span><span class="price">$4.000</span></div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-line"><span class="name">Pandebono</span><span class="dots"></span><span class="price">$4.500</span></div>
+            <small>Horneado cada mañana</small>
+          </div>
+          <div class="menu-item">
+            <div class="menu-line"><span class="name">Croissant de almendra</span><span class="dots"></span><span class="price">$9.500</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="origin">
+        <div>
+          <h3>Origen del mes: Pitalito, Huila</h3>
+          <p>Notas a panela, naranja y cacao. Disponible en grano de 250 g por $38.000.</p>
+        </div>
+        <a class="btn btn-primary" href="reservas.html">Reservar mesa</a>
+      </div>
+
+      <div class="note-band">
+        <div><strong>Leches vegetales</strong>Avena o almendra sin costo extra en cualquier bebida.</div>
+        <div><strong>Café en grano</strong>Molemos tu bolsa en la tienda para V60, prensa o moka.</div>
+        <div><strong>Alergias</strong>Cuéntanos en la barra: la panadería lleva gluten, lácteos y huevo.</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Pie: igual en todas las páginas ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html"><span class="logo-mark">CP</span> Café Páramo</a>
+          <p class="muted" style="margin-top:12px;max-width:30ch">Café de especialidad de Huila, Nariño y la Sierra Nevada, tostado cada semana en Chapinero.</p>
+        </div>
+        <div>
+          <h3>Sitio</h3>
+          <ul>
+            <li><a href="menu.html">Menú</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="reservas.html">Reservas</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Horario</h3>
+          <p>Lunes a viernes<br>7:00 a 19:00</p>
+          <p style="margin-top:6px">Sábado y domingo<br>8:00 a 20:00</p>
+        </div>
+        <div>
+          <h3>Visítanos</h3>
+          <p>Carrera 5 # 59-30<br>Chapinero, Bogotá</p>
+          <p style="margin-top:6px">+57 601 555 0142</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Café Páramo · Proyecto académico, Diseño de aplicaciones web I</span>
+        <span>Negocio ficticio: los datos de contacto son de ejemplo.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

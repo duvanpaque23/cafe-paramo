@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="t"><title id="t">Ilustración: método V60 frente a las montañas del páramo</title>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCEBE6"/><stop offset="1" stop-color="#F4F5F3"/></linearGradient></defs>
+<rect width="800" height="1000" fill="url(#sky)"/>
+<circle cx="610" cy="190" r="70" fill="#FFFFFF" opacity=".8"/>
+<path d="M0 520 L140 330 L250 440 L380 260 L520 450 L640 340 L800 500 L800 1000 L0 1000Z" fill="#9FBDB2"/>
+<path d="M0 600 L170 450 L300 560 L450 420 L600 560 L720 480 L800 540 L800 1000 L0 1000Z" fill="#6E9C8D"/>
+<path d="M0 700 Q200 620 400 680 T800 660 L800 1000 L0 1000Z" fill="#2F6F5E"/>
+<g fill="#245849">
+ <g transform="translate(110 640)"><rect x="-4" y="0" width="8" height="70" fill="#1D3A31"/><circle cx="0" cy="-8" r="26"/><circle cx="-16" cy="4" r="14"/><circle cx="16" cy="4" r="14"/></g>
+ <g transform="translate(680 620) scale(.8)"><rect x="-4" y="0" width="8" height="70" fill="#1D3A31"/><circle cx="0" cy="-8" r="26"/><circle cx="-16" cy="4" r="14"/><circle cx="16" cy="4" r="14"/></g>
+</g>
+<rect x="0" y="800" width="800" height="200" fill="#D9CBB6"/>
+<rect x="0" y="800" width="800" height="12" fill="#C4B49C"/>
+<!-- jarra -->
+<path d="M300 610 L500 610 L520 860 Q520 880 500 880 L300 880 Q280 880 280 860Z" fill="#FFFFFF" opacity=".55" stroke="#1D221F" stroke-width="5"/>
+<path d="M292 740 L508 740 L518 860 Q518 876 500 876 L300 876 Q282 876 282 860Z" fill="#5A3A26"/>
+<rect x="290" y="596" width="220" height="22" rx="6" fill="#1D221F"/>
+<!-- V60 -->
+<path d="M250 430 L550 430 L440 590 L360 590Z" fill="#F4F5F3" stroke="#1D221F" stroke-width="5" stroke-linejoin="round"/>
+<path d="M290 470 L510 470 M320 510 L480 510 M345 550 L455 550" stroke="#B7BEB8" stroke-width="4"/>
+<rect x="240" y="418" width="320" height="18" rx="6" fill="#1D221F"/>
+<path d="M552 445 q48 10 30 60 q-10 25 -50 20" fill="none" stroke="#1D221F" stroke-width="10" stroke-linecap="round"/>
+<!-- hervidor -->
+<path d="M120 250 q130 -10 190 90" fill="none" stroke="#1D221F" stroke-width="10" stroke-linecap="round"/>
+<path d="M313 345 q8 20 30 40" fill="none" stroke="#5A3A26" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+<g fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".8"><path d="M380 400 q-15 -30 0 -60 q15 -30 0 -60"/><path d="M430 405 q-15 -30 0 -60 q15 -30 0 -60"/></g>
+</svg>
